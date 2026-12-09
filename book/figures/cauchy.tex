@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\clip (0,0) rectangle (13.2,6.25);
+\draw[draw=rpaHdrRule,line width=0.356pt] (0.6,5.555) -- (12.6,5.555);
+\node[anchor=base west,inner sep=0pt] at (0.6,5.745) {\rpafigheader{f(z)=\frac{1}{2\pi i}\oint_{\gamma}\frac{f(w)}{w-z}\,\mathrm{d}w,\qquad w(t)=e^{it}}{r=1,\quad \mathrm{Res}_{w=0}\tfrac{1}{w}=1}};
+\draw[draw=rpaEdge,line width=0.498pt,fill=rpaPanel,fill opacity=0.620,rounded corners=0.175cm] (0.45,0.5) rectangle (6.45,5.075);
+\draw[draw=rpaEdge,line width=0.498pt,fill=rpaPanel,fill opacity=0.620,rounded corners=0.175cm] (6.85,0.5) rectangle (12.75,5.075);
+\draw[draw=rpaGrid,line width=0.462pt,fill=none] (1.5125,2.775) -- (5.3875,2.775);
+\draw[draw=rpaGrid,line width=0.462pt,fill=none] (3.45,4.625) -- (3.45,0.925);
+\draw[draw=rpaBlue,line width=1.067pt,fill=none] (3.45,2.775) circle[radius=1.475cm];
+\draw[draw=rpaGold,line width=0.925pt,fill=none,-{Triangle[length=6.47pt,width=5.18pt]}] (4.3391,3.9649) -- (4.0359,4.1399);
+\draw[draw=none,fill=rpaGold] (3.45,2.775) circle[radius=0.0725cm];
+\draw[draw=rpaBlue,line width=0.569pt,fill=rpaBG,fill opacity=0.820,rounded corners=0.125cm] (7.125,0.925) rectangle (12.475,4.65);
+\node[anchor=center,text=black!75,font=\fontsize{6.05}{6.95}\selectfont,inner sep=0pt] at (3.25,2.55) {$0$};
+\node[anchor=center,text=black!90,font=\fontsize{5.69}{6.54}\selectfont,inner sep=0pt] at (5.275,2.575) {$|w|=1$};
+\node[anchor=center,text=black,font=\fontsize{6.40}{7.36}\selectfont,inner sep=0pt] at (9.8,3.875) {$w(t)=e^{it}\quad (0\le t\le 2\pi)$};
+\node[anchor=center,text=black!65,font=\fontsize{6.76}{7.77}\selectfont,inner sep=0pt] at (9.8,2.925) {$\frac{\mathrm{d}w}{w}=i\,\mathrm{d}t$};
+\node[anchor=center,text=black!75,font=\fontsize{6.76}{7.77}\selectfont,inner sep=0pt] at (9.8,1.875) {$\frac{1}{2\pi i}\oint_{|w|=1}\frac{\mathrm{d}w}{w}=1$};
+\end{tikzpicture}

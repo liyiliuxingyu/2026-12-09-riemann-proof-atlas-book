@@ -1,0 +1,34 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\clip (0,0) rectangle (13.2,6.25);
+\draw[draw=rpaHdrRule,line width=0.356pt] (0.6,5.555) -- (12.6,5.555);
+\node[anchor=base west,inner sep=0pt] at (0.6,5.745) {\rpafigheader{|x|_p=p^{-v_p(x)},\qquad |x+y|_p\le\max(|x|_p,|y|_p)\qquad (p=5)}{|50+75|_5 = 5^{-3} < 5^{-2} = |50|_5 = |75|_5}};
+\draw[draw=rpaEdge,line width=0.498pt,fill=rpaPanel,fill opacity=0.620,rounded corners=0.175cm] (0.45,0.5) rectangle (6.45,5.075);
+\draw[draw=rpaEdge,line width=0.498pt,fill=rpaPanel,fill opacity=0.620,rounded corners=0.175cm] (6.85,0.5) rectangle (12.75,5.075);
+\draw[draw=rpaBlue,line width=0.711pt,fill=rpaBlue,fill opacity=0.100] (3.45,2.675) circle[radius=1.875cm];
+\draw[draw=rpaMint,line width=0.711pt,fill=rpaMint,fill opacity=0.120] (3.45,2.675) circle[radius=1.225cm];
+\draw[draw=rpaPink,line width=0.711pt,fill=rpaPink,fill opacity=0.160] (3.45,2.675) circle[radius=0.575cm];
+\draw[draw=none,fill=rpaWhite] (3.45,2.675) circle[radius=0.0562cm];
+\draw[draw=none,fill=rpaGold] (1.95,2.475) circle[radius=0.0687cm];
+\draw[draw=none,fill=rpaMint] (4.35,2.5) circle[radius=0.0687cm];
+\draw[draw=none,fill=rpaPink] (3.15,2.55) circle[radius=0.0625cm];
+\draw[draw=rpaEdge,line width=0.711pt,fill=none] (7.375,4.675) -- (7.375,1.675);
+\draw[draw=rpaSub,line width=0.569pt,fill=none,dash pattern=on 1.778pt off 1.423pt] (11.125,4.675) -- (11.125,1.75);
+\draw[draw=none,fill=rpaBlue,fill opacity=0.820,rounded corners=0.0625cm] (7.375,3.85) rectangle (11.125,4.2);
+\draw[draw=none,fill=rpaMint,fill opacity=0.820,rounded corners=0.0625cm] (7.375,2.9) rectangle (11.125,3.25);
+\draw[draw=none,fill=rpaGold,fill opacity=0.920,rounded corners=0.0625cm] (7.375,1.95) rectangle (8.125,2.3);
+\node[anchor=center,text=black,font=\fontsize{5.33}{6.14}\selectfont,inner sep=0pt] at (3.45,2.8625) {$0$};
+\node[anchor=center,text=black!58,font=\fontsize{4.98}{5.73}\selectfont,inner sep=0pt] at (3.45,2.3625) {$25\mathbb{Z}_5$};
+\node[anchor=center,text=black!65,font=\fontsize{4.98}{5.73}\selectfont,inner sep=0pt] at (3.45,3.6125) {$5\mathbb{Z}_5:\ |x|_5\le\tfrac15$};
+\node[anchor=center,text=black!90,font=\fontsize{5.69}{6.54}\selectfont,inner sep=0pt] at (3.45,4.25) {$\mathbb{Z}_5:\ |x|_5\le 1$};
+\node[anchor=center,text=black!75,font=\fontsize{5.33}{6.14}\selectfont,inner sep=0pt] at (1.95,2.225) {$7$};
+\node[anchor=center,text=black!65,font=\fontsize{5.33}{6.14}\selectfont,inner sep=0pt] at (4.35,2.25) {$15$};
+\node[anchor=center,text=black!58,font=\fontsize{4.98}{5.73}\selectfont,inner sep=0pt] at (3.15,2.775) {$50$};
+\node[anchor=center,text=black!70,font=\fontsize{4.98}{5.73}\selectfont,inner sep=0pt] at (11.125,4.825) {$\max(|a|_5,|b|_5)=5^{-2}$};
+\node[anchor=west,text=black!90,font=\fontsize{6.05}{6.95}\selectfont,inner sep=0pt] at (7.375,4.4) {$|50|_5 = |2\cdot 5^2|_5 = 5^{-2}$};
+\node[anchor=west,text=black!90,font=\fontsize{5.33}{6.14}\selectfont,inner sep=0pt] at (11.25,4.025) {$0.04$};
+\node[anchor=west,text=black!65,font=\fontsize{6.05}{6.95}\selectfont,inner sep=0pt] at (7.375,3.45) {$|75|_5 = |3\cdot 5^2|_5 = 5^{-2}$};
+\node[anchor=west,text=black!65,font=\fontsize{5.33}{6.14}\selectfont,inner sep=0pt] at (11.25,3.075) {$0.04$};
+\node[anchor=west,text=black!75,font=\fontsize{6.05}{6.95}\selectfont,inner sep=0pt] at (7.375,2.5) {$|50+75|_5 = |125|_5 = 5^{-3}$};
+\node[anchor=west,text=black!75,font=\fontsize{5.33}{6.14}\selectfont,inner sep=0pt] at (8.25,2.125) {$0.008$};
+\node[anchor=center,text=black,font=\fontsize{6.05}{6.95}\selectfont,inner sep=0pt] at (9.8,1.1) {$v_5(50+75)=3 > 2=\min(v_5(50),v_5(75))$};
+\end{tikzpicture}

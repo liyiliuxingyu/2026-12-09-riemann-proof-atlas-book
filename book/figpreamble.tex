@@ -1,0 +1,41 @@
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,shadings}
+\setsansfont{DejaVu Sans}
+% Black-and-white figure palette: the dark stage background is removed and
+% every original accent colour is mapped to a distinct black tint so that
+% curves, labels and fills stay distinguishable in print.
+\definecolor{rpaBG}{gray}{1}
+\definecolor{rpaStageIn}{gray}{1}
+\definecolor{rpaPanel}{gray}{0.955}
+\definecolor{rpaGrid}{gray}{0.8}
+\definecolor{rpaEdge}{gray}{0.35}
+\definecolor{rpaWhite}{gray}{0}
+\definecolor{rpaSub}{gray}{0.3}
+\definecolor{rpaBlue}{gray}{0.15}
+\definecolor{rpaGold}{gray}{0.32}
+\definecolor{rpaMint}{gray}{0.42}
+\definecolor{rpaPink}{gray}{0.52}
+\definecolor{rpaViolet}{gray}{0.22}
+\definecolor{rpaHdrRule}{gray}{0.62}
+% Header line of every figure: formula left, tag formula right, 12cm wide.
+% The main formula is shrunk only when it would collide with the tag.
+\newsavebox{\rpaHdrMain}
+\newsavebox{\rpaHdrTag}
+\newcommand{\rpafigheader}[2]{%
+  \sbox{\rpaHdrMain}{\textcolor{rpaWhite}{\fontsize{7.82}{9.00}\selectfont$#1$}}%
+  \sbox{\rpaHdrTag}{\textcolor{black!80}{\fontsize{5.33}{6.14}\selectfont$#2$}}%
+  \dimen0=12cm
+  \advance\dimen0 by -\wd\rpaHdrTag
+  \advance\dimen0 by -0.28cm
+  \ifdim\dimen0<2cm \dimen0=2cm \fi
+  \hbox to 12cm{%
+  \ifdim\wd\rpaHdrMain>\dimen0
+    \resizebox{\dimen0}{!}{\usebox{\rpaHdrMain}}%
+  \else
+    \usebox{\rpaHdrMain}%
+  \fi
+  \hfil\usebox{\rpaHdrTag}}}

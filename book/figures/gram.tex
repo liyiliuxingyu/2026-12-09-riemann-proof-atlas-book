@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\clip (0,0) rectangle (13.2,6.25);
+\draw[draw=rpaHdrRule,line width=0.356pt] (0.6,5.555) -- (12.6,5.555);
+\node[anchor=base west,inner sep=0pt] at (0.6,5.745) {\rpafigheader{G=(\langle v_i,v_j\rangle),\qquad 0 \le \det G \le \prod_i \|v_i\|^2}{\det G = 1 \le 1\cdot 2}};
+\draw[draw=rpaEdge,line width=0.498pt,fill=rpaPanel,fill opacity=0.620,rounded corners=0.175cm] (0.45,0.5) rectangle (7.075,5.075);
+\draw[draw=rpaEdge,line width=0.498pt,fill=rpaPanel,fill opacity=0.620,rounded corners=0.175cm] (7.4,0.5) rectangle (12.75,5.075);
+\draw[draw=rpaBlue,line width=0.640pt,fill=rpaBlue,fill opacity=0.220] (1.5,1.625) -- (3.5,1.625) -- (5.5,3.625) -- (3.5,3.625) -- cycle;
+\draw[draw=rpaBlue,line width=1.138pt,fill=none,-{Triangle[length=7.97pt,width=6.37pt]}] (1.5,1.625) -- (3.5,1.625);
+\draw[draw=rpaGold,line width=1.138pt,fill=none,-{Triangle[length=7.97pt,width=6.37pt]}] (1.5,1.625) -- (3.5,3.625);
+\draw[draw=rpaMint,line width=0.569pt,fill=none,dash pattern=on 1.423pt off 1.067pt] (3.5,3.625) -- (3.5,1.625);
+\draw[draw=rpaGold,line width=0.569pt,fill=rpaBG,fill opacity=0.820,rounded corners=0.125cm] (7.675,0.95) rectangle (12.475,4.625);
+\node[anchor=center,text=black!90,font=\fontsize{5.69}{6.54}\selectfont,inner sep=0pt] at (2.5,1.325) {$u=(1,0)$};
+\node[anchor=center,text=black!75,font=\fontsize{5.69}{6.54}\selectfont,inner sep=0pt] at (3.4,3.875) {$v=(1,1)$};
+\node[anchor=center,text=black,font=\fontsize{6.05}{6.95}\selectfont,inner sep=0pt] at (3.5,2.585) {$\mathrm{area}=1$};
+\node[anchor=center,text=black,font=\fontsize{7.11}{8.18}\selectfont,inner sep=0pt] at (10.075,3.675) {$G=\begin{pmatrix}1 & 1\\ 1 & 2\end{pmatrix}$};
+\node[anchor=center,text=black!65,font=\fontsize{6.76}{7.77}\selectfont,inner sep=0pt] at (10.075,2.55) {$\det G = 1\cdot 2 - 1^2 = 1$};
+\node[anchor=center,text=black!75,font=\fontsize{5.69}{6.54}\selectfont,inner sep=0pt] at (10.075,1.65) {$1 \le \|u\|^2\|v\|^2 = 1\cdot 2 = 2$};
+\end{tikzpicture}

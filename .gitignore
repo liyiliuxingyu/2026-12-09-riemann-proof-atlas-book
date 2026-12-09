@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+upstream/
+book/*.aux
+book/*.toc
+book/*.out
+book/*.log
+book/figtest.*
+book/fonttest.*
+*.webp
+.token
+node_modules/
